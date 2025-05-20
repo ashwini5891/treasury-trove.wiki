@@ -7,7 +7,7 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 ### Market Size
 * Over 30,000 schools in the UK, with at least 12,500 known registered Parent Teacher Associations (PTAs).
 
-* Additional market includes community sports clubs, church committees, resident associations, and other volunteer-run groups.
+* Additional market includes community sports clubs, MeetUp Groups, resident associations, and other volunteer-run groups.
 
 * Most of these groups rely on manual spreadsheets or misfit accounting software.
 
