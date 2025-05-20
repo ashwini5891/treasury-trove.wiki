@@ -23,7 +23,29 @@ Opportunity
 
 * Strong network effects possible through word-of-mouth in school and community networks.
 
+### Product Pillars/First Principles
 
+* Simplicity First: Reduce complexity, optimise for low-tech, time-poor users.
 
+* Transparency by Default: Every entry traceable, every report shareable.
+
+* Mobile-Ready, Low Friction: Quick entry, instant access anywhere.
+
+* Handovers Made Easy: Built-in continuity for rotating volunteers.
+
+* Non-Profit-Focused: Features and pricing tailored for mission-driven groups.
+
+### Target Audience & Personas
+
+<html><head></head><body>
+Persona | Description | Pain Points
+-- | -- | --
+Volunteer Treasurer (Primary) | Parent or volunteer managing funds for PTA, club, or group. | Limited time, no accounting expertise, struggles with spreadsheets.
+Committee Members (Secondary) | Other volunteers involved in approvals or reporting. | Lack of visibility, unclear paper trails.
+Successor Treasurers | Incoming volunteers taking over from predecessors. | No continuity, hard to understand prior records.
+
+</body></html>
+
+### Product Goals & Success Metrics
 
 
