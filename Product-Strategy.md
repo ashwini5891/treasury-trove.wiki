@@ -85,3 +85,19 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 
 * Templates for common fundraising activities
 
+# Risks & Assumptions
+
+| **Risk**                              | **Mitigation**                                                          |
+|--------------------------------------|-------------------------------------------------------------------------|
+| Low digital adoption among volunteers | Focus on mobile-first UX, zero-friction onboarding                      |
+| User churn after fundraising events   | Create value in off-season: budgeting, year-end reporting               |
+| Resistance to replacing spreadsheets  | Provide export options, visual diff reports, onboarding tips            |
+| Limited revenue in early years        | Optimise for scale, explore sponsorship or donations as revenue options |
+
+# Dependencies
+
+* Legal review for handling financial data
+* UX research with active PTA groups
+* Bank/payment integrations for future roadmap
+* CRM and analytics for feedback loops
+
