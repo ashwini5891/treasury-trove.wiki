@@ -34,4 +34,6 @@ However, PTAs and similar small non-profits face several challenges in managing 
 
 * Lack of financial transparency or consistency can affect planning, decision-making, and compliance.
 
+This situation is common not only in PTAs but across a wide range of volunteer-led groups, such as community sports clubs, MeetUp groups, fundraising teams, and local action networks. These groups often manage public or donated funds and need simple, reliable tools to stay organised and accountable.
+
 Treasury Trove addresses these gaps by offering a simple, affordable, and purpose-built platform that helps small non-profits track spending, manage fundraising income, and stay financially organised without the overhead of traditional tools.
