@@ -55,6 +55,7 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 - Expand to **2,000+ groups across the UK**.
 - Support **multi-user collaboration** and **audit-friendly reporting**.
 - Explore **integrations with bank feeds and payment platforms**.
+- Explore integration with apps like Classlist
 
 #### Success Metrics
 - **Activation Rate**: % of users completing onboarding + first entry  
