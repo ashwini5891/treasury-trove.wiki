@@ -1,8 +1,8 @@
-What is Treasury Trove?
+### # ### What is Treasury Trove?
 
 The easy way for non-profit treasurers to track fundraising spend, streamline reporting, and stay audit-ready.
 
-What is Treasury Trove for?
+### # What is Treasury Trove for?
 
 * Designed for small non-profits and volunteer-led groups (e.g., PTAs, sports clubs, community groups)
 
