@@ -1,8 +1,8 @@
-### What is Treasury Trove?
+# What is Treasury Trove?
 
 The easy way for non-profit treasurers to track fundraising spend, streamline reporting, and stay audit-ready.
 
-### What is Treasury Trove for?
+# What is Treasury Trove for?
 
 * Designed for small non-profits and volunteer-led groups (e.g., PTAs, sports clubs, community groups)
 
@@ -18,7 +18,7 @@ The easy way for non-profit treasurers to track fundraising spend, streamline re
 
 * Makes it easier to stay audit-ready and report to stakeholders
 
-### What problem does Treasury Trove solve?
+# What problem does Treasury Trove solve?
 
 Parent Teacher Associations (PTAs) play a vital role in supporting schools across the UK. Of the 30,000 schools nationwide, approximately 12,500 have registered PTAs. These associations organise community fundraisers to support educational initiatives, equipment, and enrichment programs that directly benefit students.
 
