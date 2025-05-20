@@ -1,8 +1,8 @@
-### Product Vision
+# Product Vision
 
 To empower the people driving community fundraising—parents, coaches, volunteers—with a tool that simplifies financial management and promotes transparency.
 
-### Market Context and Opportunity
+# Market Context and Opportunity
 
 ## Market Size
 * Over 30,000 schools in the UK, with at least 12,500 known registered Parent Teacher Associations (PTAs).
@@ -23,7 +23,7 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 
 * Strong network effects possible through word-of-mouth in school and community networks.
 
-### Product Pillars/First Principles
+# Product Pillars/First Principles
 
 * **Simplicity First**: Reduce complexity, optimise for low-tech, time-poor users.
 
@@ -35,7 +35,7 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 
 * **Non-Profit-Focused**: Features and pricing tailored for mission-driven groups.
 
-### Target Audience & Personas
+# Target Audience & Personas
 
 | **Persona**                  | **Description**                                           | **Pain Points**                                                       |
 |-----------------------------|-----------------------------------------------------------|------------------------------------------------------------------------|
@@ -44,6 +44,6 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 | Successor Treasurers         | Incoming volunteers taking over from predecessors.        | No continuity, hard to understand prior records.                      |
 
 
-### Product Goals & Success Metrics
+# Product Goals & Success Metrics
 
 
