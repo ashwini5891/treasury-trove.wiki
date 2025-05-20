@@ -46,4 +46,21 @@ To empower the people driving community fundraising—parents, coaches, voluntee
 
 # Product Goals & Success Metrics
 
+#### Short-Term Goals (6–12 months)
+- Launch MVP to selected PTA and community groups.
+- Achieve **500 active monthly users**.
+- Ensure **90%+ of users complete 3+ financial entries** within the first 30 days.
+
+#### Long-Term Goals (12–24 months)
+- Expand to **2,000+ groups across the UK**.
+- Support **multi-user collaboration** and **audit-friendly reporting**.
+- Explore **integrations with bank feeds and payment platforms**.
+
+#### Success Metrics
+- **Activation Rate**: % of users completing onboarding + first entry  
+- **Retention**: % of users active after 30/60/90 days  
+- **Net Promoter Score (NPS)**  
+- **Error Reduction**: Incidents of duplicate or misclassified entries  
+- **Time Saved**: Self-reported vs. spreadsheet tracking
+
 
